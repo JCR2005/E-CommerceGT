@@ -1,0 +1,16 @@
+{
+    "workbench.editor.autoLockGroups": {
+        "java.formatterSettingsEditor": true
+    },
+    "editor.inlineSuggest.edits.showCollapsed": true,
+    "editor.inlineSuggest.experimental.showOnSuggestConflict": "always",
+    "editor.inlineSuggest.enabled": true,
+    "editor.inlineSuggest.edits.allowCodeShifting": "always",
+    "github.copilot.enable": {
+        "*": true,
+        "plaintext": true,
+        "markdown": true,
+        "scminput": true
+    },
+    "github.copilot.inlineSuggest.enable": true
+}
